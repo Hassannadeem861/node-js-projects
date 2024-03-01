@@ -31119,7 +31119,8 @@ CREATE TABLE `tbl_ibt_users_access` (
 -- ----------------------------
 -- Table structure for `tmpauditgrv`
 -- ----------------------------
-DROP TABLE IF EXISTS `tmpauditgrv`;
+DROP TABLE IF EXISTS `
+`;
 CREATE TABLE `tmpauditgrv` (
   `DateTime` datetime DEFAULT NULL,
   `InvoiceNumber` varchar(16) DEFAULT NULL,
